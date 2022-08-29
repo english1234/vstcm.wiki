@@ -27,16 +27,20 @@ Software
 21. Separate best values for the settings screen from those for games?
 22. Render a limited set of SVG graphics, or create an inkscape plugin or something similar to allow graphics to be easily edited (FYI I have a WIP on some code which can render .OBJ files on the VSTCM based on a Github tiny renderer)
 23. Incorporate adjustments for auto tuning of draw routines
+24. Add some sort of credits/acknowledgements screen
+25. Add a reset settings option to return to defaults
 
 Hardware
 
 1. Add audio: either by adding components (including 3.5mm connector) or using improved AudioPWM (>= Teensyduino 1.57) which no longer conflicts with SPI
-2. Add wireless to PCB in order to send vector game data to VSTCM in a arcade cabinet from a nearby computer (and also potentially data not present in the MAME interface such as game ID)
-3. Switch to parallel DACs and LS95 shift registers (for added speed)
+2. Add wireless to PCB in order to send vector game data to VSTCM in a arcade cabinet from a nearby computer,or data not present in the MAME interface such as game ID, or copy ROMs to SD card
+3. Switch to parallel DACs and LS95 shift registers for X & Y (for added speed); use cheaper, lower res DACs for colours
 4. Add game controller connectors to facilitate connection either to dedicated controllers or a arcade cabinet control panel
 5. Add connector on PCB to a edge connector for a arcade cabinet harness
 6. Simplify power options, remove dependence on RB0512D (use 7805, 7905 etc regulators instead?)
 7. Add connector on PCB for IR remote
+8. Any requirement for fuses/diodes to protect PCB or power supply from component failure?
+9. Remove any unnecessary components (inductor?)
 
 Documentation
 
