@@ -26,6 +26,7 @@ Software
 20. MAME: Be able to return to menu from a game without having contextual pop menu appear (setting in .rc?)
 21. Separate best values for the settings screen from those for games?
 22. Render a limited set of SVG graphics, or create an inkscape plugin or something similar to allow graphics to be easily edited (FYI I have a WIP on some code which can render .OBJ files on the VSTCM based on a Github tiny renderer)
+23. Incorporate adjustments for auto tuning of draw routines
 
 Hardware
 
