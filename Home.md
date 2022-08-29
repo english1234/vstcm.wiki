@@ -36,6 +36,7 @@ Hardware
 4. Add game controller connectors to facilitate connection either to dedicated controllers or a arcade cabinet control panel
 5. Add connector on PCB to a edge connector for a arcade cabinet harness
 6. Simplify power options, remove dependence on RB0512D (use 7805, 7905 etc regulators instead?)
+7. Add connector on PCB for IR remote
 
 Documentation
 
