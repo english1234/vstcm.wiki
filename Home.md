@@ -9,8 +9,8 @@ Software
 3. MAME: send the shields box in Star Wars without clipping
 4. MAME: enrich interface with additional data such as game ID in order to adapt settings on VSTCM
 5. Be able to switch to (superimpose?) settings screen inside a game in order to tweak values directly
-6. Use a better font for the settings screen (Hershey?)
-7. Separate code into different files to facilitate collaborative maintenance
+DONE 6. Use a better font for the settings screen (Hershey?)
+DONE 7. Separate code into different files to facilitate collaborative maintenance
 8. Finish and incorporate Vectrex emulator (currently working slowly)
 9. Overdrive colour brightness for Star Wars shields & torpedoes / Asteroids bullets
 10. Show a splash screen with some sort of animation (logo or 3D object?) while waiting for user action (connecting USB for MAME, selecting an inbuilt game, accessing settings, ...)
@@ -45,5 +45,5 @@ Hardware
 Documentation
 
 1. Simple document describing the most basic modification to a V2 board to be compatible with V3 software (traces to DACs?)
-2. Archive v2 on Github
-3. Update the Github project readme with improvements made for V3
+DONE 2. Archive v2 on Github
+DONE 3. Update the Github project readme with improvements made for V3
