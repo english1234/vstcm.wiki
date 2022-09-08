@@ -9,26 +9,48 @@ Software
 3. MAME: send the shields box in Star Wars without clipping
 4. MAME: enrich interface with additional data such as game ID in order to adapt settings on VSTCM
 5. Be able to switch to (superimpose?) settings screen inside a game in order to tweak values directly
+
 DONE 6. Use a better font for the settings screen (Hershey?)
+
 DONE 7. Separate code into different files to facilitate collaborative maintenance
+
 8. Finish and incorporate Vectrex emulator (currently working slowly)
+
 9. Overdrive colour brightness for Star Wars shields & torpedoes / Asteroids bullets
+
 10. Show a splash screen with some sort of animation (logo or 3D object?) while waiting for user action (connecting USB for MAME, selecting an inbuilt game, accessing settings, ...)
+
 11. Move the settings screen to a menu choice from the main splash screen
+
 12. Automatically detect which game ROMs are present on the SD card, and put them in the menu
+
 13. Rename certain settings to better describe functionality
+
 14. Presets for certain hardware (WG6100, Amplifone, ...)
+
 15. Get Teensy MAME working for vector games (WIP)
+
 16. Adapt pseudo OpenGL or other 2D/3D library to facilitate game development for VSTCM (several examples on Github): create vector pong!
+
 17. Add Vecsim (currently working for Battlezone and Asteroids) to main codebase to allow these to be selected as menu choices
+
 18. Add options to tweak gamma
+
 19. Add options to tweak pincushion
+
 20. MAME: Be able to return to menu from a game without having contextual pop menu appear (setting in .rc?)
+
 21. Separate best values for the settings screen from those for games?
+
 22. Render a limited set of SVG graphics, or create an inkscape plugin or something similar to allow graphics to be easily edited (FYI I have a WIP on some code which can render .OBJ files on the VSTCM based on a Github tiny renderer)
+
 23. Incorporate adjustments for auto tuning of draw routines
+
 24. Add some sort of credits/acknowledgements screen
+
 25. Add a reset settings option to return to defaults
+
+26. Port Battlezone to V3
 
 Hardware
 
@@ -45,5 +67,8 @@ Hardware
 Documentation
 
 1. Simple document describing the most basic modification to a V2 board to be compatible with V3 software (traces to DACs?)
+
 DONE 2. Archive v2 on Github
+
 DONE 3. Update the Github project readme with improvements made for V3
+
