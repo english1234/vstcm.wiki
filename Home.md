@@ -52,6 +52,8 @@ DONE 7. Separate code into different files to facilitate collaborative maintenan
 
 26. Port Battlezone to V3
 
+27. Add a "box"test pattern and/or "dot" pattern for adjusting convergence in addition to the crosshatch. 
+
 Hardware
 
 1. Add audio: either by adding components (including 3.5mm connector) or using improved AudioPWM (>= Teensyduino 1.57) which no longer conflicts with SPI
