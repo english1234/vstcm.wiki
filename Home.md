@@ -53,6 +53,7 @@ DONE 7. Separate code into different files to facilitate collaborative maintenan
 26. Port Battlezone to V3
 
 27. Add a "box"test pattern and/or "dot" pattern for adjusting convergence in addition to the crosshatch. 
+28. Add a "screen capture" button where it would dump all of the vector commands for a screen to a file (or set of files) on the SD card.  These could then be used for a screensaver (or for the "waiting for connection" screen?) or use the buttons to go through all the saved screens.  This would be helpful for some debugging (like finding places where glitches show up). Screen dumps of the various games test patterns would also let you customize the test pattern display as well.
 
 Hardware
 
