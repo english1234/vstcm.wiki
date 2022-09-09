@@ -5,7 +5,7 @@ Roadmap ideas (in no particular order):
 Software
 
 1. Be able to connect a USB game controller to play games executed directly by vstcm
-2. Create a "waiting for USB connection" screen as default, with access to settings screen (and other games?)
+DONE 2. Create a "waiting for USB connection" screen as default, with access to settings screen (and other games?)
 3. MAME: send the shields box in Star Wars without clipping
 4. MAME: enrich interface with additional data such as game ID in order to adapt settings on VSTCM
 5. Be able to switch to (superimpose?) settings screen inside a game in order to tweak values directly
@@ -18,9 +18,9 @@ DONE 7. Separate code into different files to facilitate collaborative maintenan
 
 9. Overdrive colour brightness for Star Wars shields & torpedoes / Asteroids bullets
 
-10. Show a splash screen with some sort of animation (logo or 3D object?) while waiting for user action (connecting USB for MAME, selecting an inbuilt game, accessing settings, ...)
+DONE 10. Show a splash screen with some sort of animation (logo or 3D object?) while waiting for user action (connecting USB for MAME, selecting an inbuilt game, accessing settings, ...)
 
-11. Move the settings screen to a menu choice from the main splash screen
+DONE 11. Move the settings screen to a menu choice from the main splash screen
 
 12. Automatically detect which game ROMs are present on the SD card, and put them in the menu
 
@@ -32,7 +32,7 @@ DONE 7. Separate code into different files to facilitate collaborative maintenan
 
 16. Adapt pseudo OpenGL or other 2D/3D library to facilitate game development for VSTCM (several examples on Github): create vector pong!
 
-17. Add Vecsim (currently working for Battlezone and Asteroids) to main codebase to allow these to be selected as menu choices
+DONE 17. Add Vecsim (currently working for Battlezone and Asteroids) to main codebase to allow these to be selected as menu choices
 
 18. Add options to tweak gamma
 
@@ -52,7 +52,7 @@ DONE 7. Separate code into different files to facilitate collaborative maintenan
 
 26. Port Battlezone to V3
 
-27. Add a "box"test pattern and/or "dot" pattern for adjusting convergence in addition to the crosshatch. 
+27. Add a "box" test pattern and/or "dot" pattern for adjusting convergence in addition to the crosshatch. 
 
 28. Add a "screen capture" button where it would dump all of the vector commands for a screen to a file (or set of files) on the SD card.  These could then be used for a screensaver (or for the "waiting for connection" screen?) or use the buttons to go through all the saved screens.  This would be helpful for some debugging (like finding places where glitches show up). Screen dumps of the various games test patterns would also let you customize the test pattern display as well.
 
