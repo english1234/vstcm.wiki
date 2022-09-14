@@ -58,6 +58,9 @@ DONE 17. Add Vecsim (currently working for Battlezone and Asteroids) to main cod
 
 29. Have several options for the on-screen status during the game play:  DT, FPS, or maybe even one where it only appears if the DT<=1 so you know you are not drawing fast enough to draw the frame when that shows up.
 
+30. Have a more flexible menu system which allows for text values, as well as numeric ranges.
+
+
 Hardware
 
 1. Add audio: either by adding components (including 3.5mm connector) or using improved AudioPWM (>= Teensyduino 1.57) which no longer conflicts with SPI
