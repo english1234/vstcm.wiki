@@ -5,9 +5,13 @@ Roadmap ideas (in no particular order):
 Software
 
 1. Be able to connect a USB game controller to play games executed directly by vstcm
+
 DONE 2. Create a "waiting for USB connection" screen as default, with access to settings screen (and other games?)
+
 3. MAME: send the shields box in Star Wars without clipping
+
 4. MAME: enrich interface with additional data such as game ID in order to adapt settings on VSTCM
+
 5. Be able to switch to (superimpose?) settings screen inside a game in order to tweak values directly
 
 DONE 6. Use a better font for the settings screen (Hershey?)
