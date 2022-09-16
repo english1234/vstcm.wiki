@@ -64,6 +64,8 @@ DONE 17. Add Vecsim (currently working for Battlezone and Asteroids) to main cod
 
 30. Have a more flexible menu system which allows for text values, as well as numeric ranges.
 
+31. Have a screen showing the contents of the SD card: ROMs, sound files, etc.
+
 
 Hardware
 
