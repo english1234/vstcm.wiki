@@ -54,7 +54,7 @@ DONE 17. Add Vecsim (currently working for Battlezone and Asteroids) to main cod
 
 25. Add a reset settings option to return to defaults
 
-26. Port Battlezone to V3
+DONE 26. Port Battlezone to V3
 
 27. Add a "box" test pattern and/or "dot" pattern for adjusting convergence in addition to the crosshatch. 
 
@@ -81,7 +81,7 @@ Hardware
 
 Documentation
 
-1. Simple document describing the most basic modification to a V2 board to be compatible with V3 software (traces to DACs?)
+DONE 1. Simple document describing the most basic modification to a V2 board to be compatible with V3 software (traces to DACs?)
 
 DONE 2. Archive v2 on Github
 
