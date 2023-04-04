@@ -32,9 +32,9 @@ DONE 11. Move the settings screen to a menu choice from the main splash screen
 
 14. Presets for certain hardware (WG6100, Amplifone, ...)
 
-15. Get Teensy MAME working for vector games (WIP)
+DONE 15. Get Teensy MAME working for vector games
 
-16. Adapt pseudo OpenGL or other 2D/3D library to facilitate game development for VSTCM (several examples on Github): create vector pong!
+DONE 16. Adapt pseudo OpenGL or other 2D/3D library to facilitate game development for VSTCM (several examples on Github): create vector pong!
 
 DONE 17. Add Vecsim (currently working for Battlezone and Asteroids) to main codebase to allow these to be selected as menu choices
 
