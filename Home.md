@@ -66,6 +66,9 @@ DONE 26. Port Battlezone to V3
 
 31. Have a screen showing the contents of the SD card: ROMs, sound files, etc.
 
+32. Suggestion from smdjeff: [vstcm/Teensy code/vst_Colour_Mod_v3/drawing.cpp]
+ xcorr = xf * (1.0 - yf * yf * .000000013) + 2048.0;  //These are experimental at this point but seem to do OK on the 6100 monitor 
+Some vector games have linearity and pincushion in the deflection board, some are on the game boards. Consider adding linearity. Consider making them adjustable values, not just on / off.
 
 Hardware
 
